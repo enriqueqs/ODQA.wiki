@@ -12,5 +12,7 @@
 ## Cloud computing
 - [DTU HPC Setup for Python 3 Projects](https://github.com/YoungChulDK/DTU-HPC-Setup)
 
+## Other projects
+- [Generation of questions starting from text](https://github.com/patil-suraj/question_generation)
 ## Requirements
 
